@@ -13,6 +13,11 @@
             </div>
             <div class="pb-4 ">Custom authentication (OAuth) configurations.</div>
         </div>
+        <div class="md:w-96">
+            <x-forms.checkbox instantSave="instantSaveRegistration" id="is_oauth_registration_enabled"
+                helper="Allow users to self-register with OAuth providers even when general registration is disabled."
+                label="OAuth Registration Allowed" />
+        </div>
         <div class="flex flex-col gap-2 pt-4">
             @foreach ($oauth_settings_map as $oauth_setting)
                 <div class="p-4 border dark:border-coolgray-300 border-neutral-200">
